@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JUCEMG Login Reset</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="card">
+      <div class="eyebrow">JUCEMG</div>
+      <h1>Resetar login</h1>
+      <p class="subtitle">
+        Limpa cookies, local storage e cache só dos domínios da JUCEMG.
+      </p>
+
+      <label class="check">
+        <input id="includeGov" type="checkbox" />
+        <span>Também limpar sessão do gov.br</span>
+      </label>
+
+      <button id="resetBtn" type="button">Resetar e abrir portal</button>
+      <p id="status" class="status">Pronto para limpar a sessão.</p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

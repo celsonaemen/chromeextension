@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "JUCEMG Login Reset",
+  "version": "1.0.0",
+  "description": "Limpa os dados de sessão da JUCEMG para permitir novo login com outra conta.",
+  "action": {
+    "default_title": "Resetar login JUCEMG",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "browsingData",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://jucemg.mg.gov.br/*",
+    "https://portalservicos.jucemg.mg.gov.br/*",
+    "https://www.gov.br/*",
+    "https://sso.acesso.gov.br/*"
+  ]
+}
